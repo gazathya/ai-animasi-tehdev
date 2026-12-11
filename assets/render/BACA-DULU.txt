@@ -1,0 +1,22 @@
+EPISODE {{EP}} - {{JUDUL}} (Teh Developer)
+
+CARA PAKAI
+1. Ekstrak zip ini ke sebuah folder.
+2. Windows: klik dua kali RENDER.bat
+   Mac: klik kanan RENDER.command, pilih Open (pertama kali saja)
+3. Tunggu sampai muncul "Selesai". Hasilnya: episode{{EP}}.mp4 di folder yang sama.
+
+TES CEPAT (opsional): buka terminal di folder ini lalu jalankan
+   Windows:  RENDER.bat --seconds 5 --w 540 --h 960 --out tes.mp4
+   Mac:      ./RENDER.command --seconds 5 --w 540 --h 960 --out tes.mp4
+
+KEBUTUHAN
+- Node.js dan ffmpeg
+- Koneksi internet saat render (halaman memuat Three.js dan font Inter dari internet)
+
+ISI
+- voiceover.mp3 berisi suara narator + efek suara.
+
+Total video sekitar {{DETIK}} detik. Render bisa makan waktu puluhan menit.
+Jangan tutup jendelanya dan jangan biarkan laptop sleep.
+Kalau ada error, salin teks errornya dan kirim ke Claude.
